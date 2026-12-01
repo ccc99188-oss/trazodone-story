@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>一顆藥的兩種身分｜Trazodone 與美舒鬱的故事</title>
+<meta name="description" content="Trazodone 從義大利的抗憂鬱藥，變成全世界最常用的助眠藥之一。劑量不同，它就是不同的藥。">
+<meta property="og:title" content="一顆藥的兩種身分｜Trazodone 與美舒鬱的故事">
+<meta property="og:description" content="劑量決定身分：低劑量助眠，高劑量抗憂鬱。">
+<meta property="og:type" content="article">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💊</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<style>
+:root{
+  --bg:#F6F5F8;
+  --surface:#FFFFFF;
+  --surface-2:#EDEBF2;
+  --ink:#1B1A23;
+  --muted:#605D70;
+  --line:#CBC7D6;
+  --accent:#5B4B9B;
+  --chg:#A8700B;
+  --bad:#A33A2A;
+  --good:#2E7D55;
+  --c1:#5B4B9B;
+  --c2:#A33A2A;
+  --c3:#1F7A8C;
+  --c4:#B5651D;
+  --serif:"Noto Serif TC",Georgia,"Songti TC",serif;
+  --sans:"Noto Sans TC",Inter,-apple-system,"Microsoft JhengHei",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#13121A;--surface:#1D1B26;--surface-2:#262330;--ink:#EAE7F0;
+    --muted:#9F9AB0;--line:#3C3848;--accent:#A99BE0;--chg:#D9A23B;
+    --bad:#E08270;--good:#6FC394;
+    --c1:#A99BE0;--c2:#E08270;--c3:#5FBDD0;--c4:#E0A05C;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+img{max-width:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.75;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:880px;margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));}
+
+.back{display:inline-block;font-size:.85rem;color:var(--muted);text-decoration:none;
+  margin:1.2rem 0 0;padding:.25rem 0}
+.back:hover{color:var(--accent)}
+
+/* ---- hero ---- */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 3.5rem);
+  padding-bottom:3rem;background:var(--surface-2);border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);margin:0 0 1rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,6vw,3.1rem);line-height:1.2;
+  margin:0 0 1rem;text-wrap:balance;letter-spacing:.01em}
+.lede{font-size:clamp(1rem,2.4vw,1.15rem);color:var(--muted);margin:0;max-width:34em}
+.span{display:inline-block;font-family:var(--mono);font-size:.78rem;color:var(--muted);
+  margin-top:1.5rem;padding:.3rem .7rem;border:1px solid var(--line);border-radius:999px;
+  font-variant-numeric:tabular-nums}
+.byline{font-size:.85rem;color:var(--muted);margin:.9rem 0 0}
+
+/* ---- sections ---- */
+section{padding-block:3.5rem}
+.sec-head{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;margin-bottom:.5rem}
+.sec-num{font-family:var(--mono);font-size:.78rem;color:var(--accent);letter-spacing:.1em}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.4rem,3.6vw,1.9rem);margin:0;
+  text-wrap:balance}
+.sec-note{color:var(--muted);margin:.35rem 0 2rem;max-width:40em}
+h3{font-family:var(--serif);font-weight:700;font-size:1.15rem;margin:2.5rem 0 .6rem}
+
+/* ---- 表格 ---- */
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:560px}
+th,td{padding:.7rem .85rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--surface-2);font-weight:700;font-size:.8rem;white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
+tbody th{font-weight:500;white-space:nowrap}
+td{color:var(--muted)}
+.chron td:first-child{font-family:var(--mono);font-size:.78rem;white-space:nowrap;color:var(--ink);
+  font-variant-numeric:tabular-nums;width:1%}
+.chron tr.era td{background:var(--surface-2);font-family:var(--serif);font-weight:700;
+  color:var(--accent);font-size:.95rem;white-space:nowrap;padding-block:.55rem}
+.chron tr.era td:first-child{font-family:var(--serif);font-size:.95rem;color:var(--accent)}
+
+/* ---- 圖 ---- */
+.tl{margin:0 0 1.6rem;overflow-x:auto;background:var(--surface);border:1px solid var(--line);
+  border-radius:14px;padding:1.3rem 1.1rem 1rem}
+.tl svg{display:block;width:100%;min-width:700px;height:auto}
+.tl.narrow svg{min-width:460px}
+.tl figcaption{font-family:var(--mono);font-size:.7rem;color:var(--muted);text-align:center;
+  margin-top:.5rem;line-height:1.6}
+
+/* ---- 讀圖重點 ---- */
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.4rem}
+.read{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.2rem;min-width:0}
+.read b{display:block;font-family:var(--serif);font-size:1rem;margin-bottom:.35rem}
+.read p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* ---- 受體卡片 ---- */
+.rcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1rem;margin-top:1.6rem}
+.rc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.3rem;min-width:0;
+  display:flex;flex-direction:column;gap:.1rem}
+.rc .icon{display:block;margin-bottom:.7rem}
+.rc .icon svg{display:block;width:100%;max-width:230px;height:auto;margin:0 auto}
+.rc .tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent)}
+.rc .ttl{font-family:var(--serif);font-weight:700;font-size:1.15rem;margin:.2rem 0 .5rem}
+.rc p{margin:.3rem 0;font-size:.9rem;color:var(--muted)}
+.rc p b{color:var(--ink);font-weight:500}
+.rc .side{margin-top:.8rem;padding-top:.7rem;border-top:1px solid var(--line);font-size:.86rem}
+.rc .side span{color:var(--bad);font-weight:700}
+
+/* ---- 藥物規格 ---- */
+.spec{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:.8rem;margin-bottom:1.6rem}
+.spec div{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.1rem;min-width:0}
+.spec span{display:block;font-family:var(--mono);font-size:.67rem;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
+.spec b{display:block;font-size:.95rem;font-weight:700;color:var(--ink);line-height:1.45}
+.spec b small{display:block;font-weight:400;font-size:.8rem;color:var(--muted);margin-top:.15rem}
+
+/* ---- 重點框 ---- */
+.keynote{margin-top:1.8rem;padding:1.4rem 1.5rem;background:var(--surface-2);
+  border:1px solid var(--line);border-radius:14px}
+.keynote p{margin:0;font-size:1rem;line-height:1.85}
+.keynote p + p{margin-top:.8rem}
+.keynote b{color:var(--accent)}
+
+/* ---- 個人心得 ---- */
+.memo{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.5rem 1.6rem;margin-top:1.4rem}
+.memo p{margin:0 0 1rem;font-size:.97rem;line-height:1.95}
+.memo p:last-child{margin-bottom:0}
+.memo .who{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:1rem}
+
+/* ---- 連結卡 ---- */
+.xlink{display:block;text-decoration:none;color:inherit;background:var(--surface);
+  border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.5rem;margin-top:1.4rem;
+  transition:border-color .15s,transform .15s}
+.xlink:hover{border-color:var(--accent);transform:translateY(-2px)}
+.xlink .k{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent)}
+.xlink .t{font-family:var(--serif);font-weight:700;font-size:1.2rem;margin:.3rem 0 .4rem}
+.xlink p{margin:0;font-size:.9rem;color:var(--muted)}
+.xlink .go{display:inline-block;margin-top:.8rem;font-size:.88rem;color:var(--accent);font-weight:700}
+
+/* ---- footer ---- */
+footer{border-top:1px solid var(--line);padding-block:2.5rem 3.5rem;color:var(--muted);font-size:.85rem}
+footer ul{margin:.5rem 0 0;padding-left:1.1rem}
+footer li{margin:.3rem 0}
+.disclaim{background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+  padding:1.1rem 1.2rem;margin-bottom:1.8rem;font-size:.88rem;color:var(--muted)}
+.disclaim b{color:var(--ink)}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <a class="back" href="https://ccc99188-oss.github.io/">← 回作品集</a>
+    <p class="eyebrow">Pharmacology / 1966 – 2026</p>
+    <h1>一顆藥的兩種身分</h1>
+    <p class="lede">Trazodone 原本是為了治療憂鬱而生的。半個世紀後，大多數人拿到它，是為了睡覺。劑量不同，它幾乎就是兩種不同的藥。</p>
+    <p class="span">60 年 · 2 種身分 · 4 個受體</p>
+    <p class="byline">林俊言 醫師</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <div class="sec-head"><span class="sec-num">01</span><h2>故事年表</h2></div>
+  <p class="sec-note">義大利的一間藥廠，想找一種能減少「精神上的痛苦」的分子。結果做出來的東西，後來走上了一條沒人預料到的路。</p>
+  <div class="scroll">
+    <table class="chron">
+      <tbody>
+        <tr class="era"><td>出身</td><td>義大利，Angelini 藥廠</td></tr>
+        <tr><td>1966</td><td>Palazzo（化學）與 Silvestrini（藥理）合成 triazolopyridine 系列，編號 AF 1161，當年 10 月提出專利</td></tr>
+        <tr><td>1972</td><td>以 <b>Trittico</b> 在義大利上市。上市時，沒有人清楚它到底怎麼作用</td></tr>
+
+        <tr class="era"><td>擴散</td><td>走向世界</td></tr>
+        <tr><td>1981</td><td>美國 FDA 核准治療憂鬱症，商品名 Desyrel。是最早的「非三環類」抗憂鬱藥之一</td></tr>
+        <tr><td>1980 年代</td><td>陸續出現 priapism（持續勃起）的病例報告，列入仿單警語</td></tr>
+
+        <tr class="era"><td>轉身</td><td>被取代，然後找到新位置</td></tr>
+        <tr><td>1987</td><td>Fluoxetine 上市。SSRI 耐受性更好，很快把 trazodone 擠出抗憂鬱的第一線</td></tr>
+        <tr><td>1990 年代</td><td>醫師發現它的鎮靜作用正好補上 SSRI 造成的失眠。低劑量開始被大量用來助眠</td></tr>
+        <tr><td>2000 年代</td><td>成為美國最常開立的助眠藥之一 —— 但<b>從未取得失眠的適應症</b></td></tr>
+        <tr><td>2010</td><td>緩釋劑型 Oleptro 在美國核准，後因商業因素停售</td></tr>
+        <tr><td>至今</td><td>在台灣以 <b>美舒鬱（Mesyrel）</b> 等品項流通，低劑量助眠是最常見的用法</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><span class="sec-num">02</span><h2>劑量決定身分</h2></div>
+  <p class="sec-note">這是理解 trazodone 的關鍵一張圖。它同時會接上四個受體，但<b>每個受體需要的劑量不一樣</b>。低劑量時只有「讓人想睡」的那幾個被佔住；要讓抗憂鬱的那一個也上來，劑量得拉高好幾倍。</p>
+
+  <figure class="tl">
+    <svg viewBox="0 0 940 430" role="img" aria-label="劑量與受體佔據率的示意曲線。橫軸為每日劑量 25 到 600 毫克的對數刻度，縱軸為受體被佔住的比例。5-HT2A 最早飽和，α1 與 H1 次之，三者在 25 到 100 毫克的低劑量區間已大致被佔住；SERT 的曲線最晚上升，要到 150 到 600 毫克的高劑量區間才明顯增加。">
