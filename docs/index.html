@@ -93,6 +93,8 @@ td{color:var(--muted)}
 .chron tr.era td{background:var(--surface-2);font-family:var(--serif);font-weight:700;
   color:var(--accent);font-size:.95rem;white-space:nowrap;padding-block:.55rem}
 .chron tr.era td:first-child{font-family:var(--serif);font-size:.95rem;color:var(--accent)}
+/* 手機：年表不用橫向捲動，文字自動換行 */
+@media (max-width:640px){.chron{min-width:0}.chron td{padding-inline:.7rem}.chron td:first-child{width:6.6em;white-space:normal}.chron tr.era td{white-space:normal}}
 
 /* ---- 圖 ---- */
 .tl{margin:0 0 1.6rem;overflow-x:auto;background:var(--surface);border:1px solid var(--line);
