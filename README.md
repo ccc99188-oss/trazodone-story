@@ -2,7 +2,7 @@
 
 Trazodone 原本是為了治療憂鬱而生的。半個世紀後，大多數人拿到它，是為了睡覺。
 
-**網頁版 → [https://ccc99188-oss.github.io/trazodone-story/](https://ccc99188-oss.github.io/trazodone-story/)**
+**網頁版 → [https://chunyenlin.com/trazodone-story/](https://chunyenlin.com/trazodone-story/)**
 
 ## 這頁在講什麼
 
